@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio - Alwia Ilham Mustofa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f7f7f7;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #007bff, #00b7ff);
+            padding: 50px 20px;
+            text-align: center;
+            color: white;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 1.2rem;
+        }
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            font-weight: bold;
+            color: #007bff;
+        }
+        .about, .skills, .projects, .contact {
+            background: white;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+        .skills li {
+            background: #e9f3ff;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+        }
+        .projects .card {
+            background: #f1f9ff;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+        .contact a {
+            color: #007bff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Alwia Ilham Mustofa</h1>
+        <p>Web Developer | Flutter Developer | Agile Enthusiast</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Tentang Saya -->
+        <section class="about">
+            <h2 class="section-title">Tentang Saya</h2>
+            <p>Saya adalah mahasiswa Informatika semester 7 yang sudah magang di PT. Mitra Aplikasi Teknologi. Saya menekuni bidang web development dan mobile development menggunakan Flutter, dan saya juga hobi naik gunung.</p>
+        </section>
+
+        <!-- Skills -->
+        <section class="skills">
+            <h2 class="section-title">Keahlian</h2>
+            <ul>
+                <li>Laravel & PHP</li>
+                <li>Flutter</li>
+                <li>MySQL & Database Design</li>
+                <li>REST API Development</li>
+                <li>HTML, CSS, JavaScript</li>
+            </ul>
+        </section>
+
+        <!-- Projects -->
+        <section class="projects">
+            <h2 class="section-title">Proyek</h2>
+
+            <div class="card">
+                <h3>Aplikasi Manajemen Agile</h3>
+                <p>Membangun fitur Sprint dan Task menggunakan Laravel, Blade, dan API. Termasuk halaman admin interaktif dengan fetch API.</p>
+            </div>
+
+            <div class="card">
+                <h3>Aplikasi Booking Tiket Pendakian</h3>
+                <p>Membuat sistem booking pendakian Gunung Ungaran dengan manajemen user, CRUD data booking, dan tampilan frontend.</p>
+            </div>
+
+            <div class="card">
+                <h3>Aplikasi PS Rental 24 Jam (Flutter)</h3>
+                <p>Membangun fitur login, dashboard, navigasi halaman, serta manajemen program kerja PS Rental.</p>
+            </div>
+        </section>
+
+        <!-- Kontak -->
+        <section class="contact">
+            <h2 class="section-title">Kontak</h2>
+            <p>Email: alwia@gmail.com</p>
+            <p>WhatsApp: 088232030784</p>
+            <p>GitHub: <a href="#">github.com/alwia</a></p>
+        </section>
+
+    </div>
+</body>
+</html>
